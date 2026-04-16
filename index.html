@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treemap Diagram - FreeCodeCamp Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Archivo+Black&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <h1 id="title">Video Game Sales Treemap</h1>
+        <p id="description">
+          Top 100 most sold video games grouped by platform category.
+        </p>
+      </header>
+
+      <section class="viz-card" aria-label="Treemap visualization">
+        <svg id="treemap-svg"></svg>
+      </section>
+
+      <section class="legend-card" aria-label="Legend section">
+        <svg id="legend"></svg>
+      </section>
+    </main>
+
+    <div id="tooltip" role="status" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="script.js"></script>
+
+    <!--
+      Optional: enable while validating with freeCodeCamp test suite
+      <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+    -->
+  </body>
+</html>
